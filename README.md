@@ -58,7 +58,7 @@
 $$ f(\boldsymbol{x}) = w_1 x_1 + w_2 x_2 + \dots + w_d x_d + b, $$
 一般用向量形式写成
 $$ f(\boldsymbol{x}) = \boldsymbol{w}^\mathrm{T}\boldsymbol{x} + b$$
-###  线性回归
+###  线性回归（最小二乘法）
 #### 一元线性回归
 #### 多元线性回归
-### 对数几率回归
+### 对数几率回归（极大似然估计）
