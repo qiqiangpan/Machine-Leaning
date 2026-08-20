@@ -39,7 +39,8 @@
 - 查准率（准确率）、查全率（召回率）与F1(P、R与F1)
 	> 查准率:模型预测的好瓜中有多少是真的好瓜
 	> 查全率：所有好瓜中有多少比例被模型挑出来了
-	> F1:$$F1=\frac{2\times P\times R}{P+R}=\frac{2\times TP}{\text{样例总数}+TP-TN}.$$
+	> F1:
+ 	> $$F1=\frac{2\times P\times R}{P+R}=\frac{2\times TP}{\text{样例总数}+TP-TN}.$$
 
 	**二分类结果混淆矩阵**
 	
